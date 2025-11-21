@@ -60,7 +60,7 @@ Your interest in improving this project is highly valued! Whether it's reporting
 # 📧 Contact
 Have a question about the data, the DAX logic, or just want to chat about the project? Feel free to reach out!
 
-**Project Link**: [Insert Your GitHub Repository URL Here]
+**Project Link**: [Repository URL](https://github.com/varunkumar-xlsx/Blinkit-grocery-Analysis)
 
 **My Name** : **VarunKumar Vakamullu**
 

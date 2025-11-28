@@ -64,7 +64,7 @@ Have a question about the data, the DAX logic, or just want to chat about the pr
 
 **My Name** : **VarunKumar Vakamullu**
 
-**LinkedIn** : [**VarunKumar Vakamullu**](www.linkedin.com/in/varun-kumar-vakamullu-b07571316)
+**LinkedIn** : [**VarunKumar Vakamullu**](https://www.linkedin.com/in/varun-kumar-vakamullu-b07571316/)
 
 **Email** : kumarvarunxlsx.21@gmail.com
 
